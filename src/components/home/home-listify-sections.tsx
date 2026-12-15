@@ -5,6 +5,7 @@ import { TaskPostCard } from "@/components/shared/task-post-card";
 import { ContentImage } from "@/components/shared/content-image";
 import { buildPostUrl, getPostImages } from "@/lib/task-data";
 import { siteContent } from "@/config/site.content";
+import { PartnerNote } from "@/components/shared/partner-note";
 import { DirectoriesTabs } from "@/components/home/directories-tabs";
 import { Button } from "@/components/ui/button";
 import { ListingBookmarkButton, ListingHeartButton } from "@/components/home/home-feed-save-buttons";
@@ -115,12 +116,15 @@ export function HomeListifySections({ posts }: { posts: SitePost[] }) {
                 </div>
               ))}
             </div>
-            <PromoCard
-              title={copy.promoUnlockTitle}
-              bullets={copy.promoUnlockBullets}
-              ctaLabel={copy.promoUnlockCta}
-              href="/register"
-            />
+            <div className="flex h-full flex-col gap-6">
+              <PromoCard
+                title={copy.promoUnlockTitle}
+                bullets={copy.promoUnlockBullets}
+                ctaLabel={copy.promoUnlockCta}
+                href="/register"
+              />
+              <PartnerNote variant="card" />
+            </div>
           </div>
         </div>
       </section>

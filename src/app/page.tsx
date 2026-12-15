@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { NavbarShell } from "@/components/shared/navbar-shell";
 import { Footer } from "@/components/shared/footer";
-import { PartnerNote } from "@/components/shared/partner-note";
 import { HeroSection } from "@/components/home/hero-section";
 import { CTASection } from "@/components/home/cta-section";
 import { HomeListifySections } from "@/components/home/home-listify-sections";
@@ -67,7 +66,6 @@ export default async function HomePage() {
 
         <HomeListifySections posts={listingPosts} />
         <CTASection />
-        <PartnerNote />
       </main>
       <Footer />
     </div>

@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { SITE_CONFIG } from '@/lib/site-config'
 import { siteContent } from '@/config/site.content'
 import { CATEGORY_OPTIONS } from '@/lib/categories'
+import { PartnerNote } from '@/components/shared/partner-note'
 
 const footerCats = CATEGORY_OPTIONS.slice(0, 10)
 
@@ -10,6 +11,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-neutral-200/90 bg-white">
+      <PartnerNote />
       <div className="mx-auto max-w-[1600px] px-4 py-14 sm:px-6 lg:px-10">
         <div className="grid gap-12 lg:grid-cols-[1.1fr_1fr_1fr_1fr]">
           <div>

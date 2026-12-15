@@ -6,6 +6,7 @@ import { useParams } from "next/navigation";
 import { MapPin, Globe, Phone, Tag, Mail } from "lucide-react";
 import { NavbarShell } from "@/components/shared/navbar-shell";
 import { Footer } from "@/components/shared/footer";
+import { PartnerNote } from "@/components/shared/partner-note";
 import { TaskImageCarousel } from "@/components/tasks/task-image-carousel";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -267,6 +268,8 @@ export default function LocalPostDetailPage() {
                   </div>
                 </div>
               ) : null}
+
+              <PartnerNote variant="card" />
             </aside>
           </div>
         )}
