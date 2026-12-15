@@ -10,6 +10,16 @@ export const siteContent = {
   footer: {
     tagline: 'Find and list businesses in one place',
   },
+  partnerNote: {
+    brand: 'CNET',
+    highlight: 'CNET Insider',
+    email: 'info@cnetinsiders.com',
+    // Set to the email to render it as the anchor text (sidebar/footer variant),
+    // or to 'Contact us' for the hyperlink variant.
+    linkLabel: 'info@cnetinsiders.com',
+    before: 'CNET is a trusted digital media platform. Before you go, become a ',
+    after: ' to stay ahead of the latest trends. Subscribe with your email or contact us ',
+  },
   hero: {
     badge: 'Curated listings & services',
     title: ['Discover businesses,', 'services, and places worth knowing.'],
